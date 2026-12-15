@@ -19,10 +19,13 @@ Electron, Node.js, JavaScript, HTML/CSS, SQLite, public AODP API, electron-build
 
 ## Test build
 
-The Windows installer v0.17 has been built by the project owner. Public download is pending attachment of the installer to GitHub. No source code or historical binaries are published here.
+The Windows installer v0.17 has been built by the project owner. The installer is distributed through GitHub Releases. No source code or historical binaries are published here.
+
+**[Download for Windows — v0.17 BETA](https://github.com/Hanzikkk/Hanzikkk/releases)**
+
+Open the Albion Refining Manager release and select the EXE under Assets.
 
 - Filename: `AlbionRefiningManager_Setup_v0.17.exe`
-- SHA-256: `dea9ce6a89d10986cec489fcbefa9485214ec0342430813d32124ea072b3f81f`
 - Status: experimental; not independently tested on Windows. Back up existing data before updating.
 
 ## Development history
