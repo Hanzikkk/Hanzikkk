@@ -1,6 +1,6 @@
 # Albion Refining Manager
 
-**Windows desktop application · v0.17 test build · In development**
+**Windows desktop application · v0.19.2 test build · In development**
 
 An independent companion tool for Albion Online players focused on resource refining, market analysis and investment planning. It uses public Albion Online Data Project market data and local calculations; it does not automate gameplay or access game memory.
 
@@ -12,6 +12,10 @@ An independent companion tool for Albion Online players focused on resource refi
 - Tier-based specialization tree with automatic saving and estimated focus costs.
 - Persistent SQLite storage separate from application installation, with migration and backup mechanisms.
 - Floating local rule-based assistant (beta), categorized settings and custom dialogs.
+- Transport planning with cargo estimates, owned mount library, mount recommendations and public market prices for supported mounts.
+- Multi-stage refining chains, consolidated shopping tables by city, production balances and combined investment orders.
+- Manual purchase batches at different prices, weighted average costs, remaining quantities and dynamic profit forecasts.
+- Automatic Windows updates through GitHub Releases; update detection and installation were successfully tested by the project owner.
 
 ## Technology
 
@@ -19,14 +23,13 @@ Electron, Node.js, JavaScript, HTML/CSS, SQLite, public AODP API, electron-build
 
 ## Test build
 
-The Windows installer v0.17 has been built by the project owner. The installer is distributed through GitHub Releases. No source code or historical binaries are published here.
+The current test version is v0.19.2. Windows installers are distributed through GitHub Releases; source code is not published here.
 
-**[Download for Windows — v0.17 BETA](https://github.com/Hanzikkk/Hanzikkk/releases)**
+**[Download for Windows — v0.19.2 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
 
-Open the Albion Refining Manager release and select the EXE under Assets.
+Select the EXE under Assets for a first installation. Existing installations with the updater can check for updates. Release metadata and blockmaps support automatic updates.
 
-- Filename: `AlbionRefiningManager_Setup_v0.17.exe`
-- Status: experimental; not independently tested on Windows. Back up existing data before updating.
+Status: experimental; back up existing data before updating.
 
 ## Development history
 
@@ -34,10 +37,10 @@ See [CHANGELOG.md](CHANGELOG.md) for the version-by-version history.
 
 ## Known limitations
 
-Some base focus costs and rounding rules remain unverified. Market data can be stale or incomplete. Orderbook depth is not fully integrated into optimization; repeated use of returned resources and automatic historical aggregation remain unfinished. The 10 GiB storage threshold is not a guaranteed physical file-size cap. The assistant is rule-based, not a trained language model. Results are estimates, not guaranteed in-game profits.
+Some base focus costs and rounding rules remain unverified. Market data can be stale or incomplete. Orderbook depth is not fully integrated into optimization; material return reuse is estimated and automatic historical aggregation remains unfinished. The 10 GiB storage threshold is not a guaranteed physical file-size cap. The assistant is rule-based, not a trained language model. Transport equipment coverage is incomplete, some weights are estimated, mount prices require manual refresh, and transport costs are not yet deducted from projected profits. Purchase tracking is manual. Results are estimates, not guaranteed in-game profits.
 
 ## Polski opis
 
-Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Projekt rozwijany iteracyjnie, obecnie w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
+Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.19.2 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
 
 Projekt nie jest oficjalnym produktem Albion Online ani Sandbox Interactive.
