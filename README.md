@@ -18,6 +18,8 @@ Currently developing **The Corner Game Shop (GameShop)** and **Pierwsi**, alongs
 | [**RavenRP**](https://github.com/Hanzikkk/RavenRP-Showcase) | A FiveM roleplay server: gameplay systems, interfaces, configuration and integration | Server and script showcase; no downloadable resources |
 | [**AntiMultiAccount**](https://github.com/Hanzikkk/AntiMultiAccount) | Minecraft administration tools with GUI, MySQL storage and LuckPerms integration | Public documentation and compiled plugin releases |
 
+| [**Albion Refining Manager**](projects/albion-refining-manager) | Windows desktop companion for market analysis, refining optimization, inventory and a local assistant | v0.17 test build · showcase and changelog |
+
 ## My workshop
 
 - **Game design:** progression, resource economies, production and minigames.
@@ -25,10 +27,10 @@ Currently developing **The Corner Game Shop (GameShop)** and **Pierwsi**, alongs
 - **Interfaces:** menus, HUDs, information layout and consistent presentation.
 - **Iteration:** player feedback, practical tests and ongoing improvements.
 
-Technologies used across my projects: **Godot / GDScript**, **FiveM / Lua / NUI**, **Java / Bukkit API**, **MySQL**.
+Technologies used across my projects: **Godot / GDScript**, **FiveM / Lua / NUI**, **Java / Bukkit API**, **MySQL**, **Electron / JavaScript / SQLite**.
 
 ## Po polsku
 
-Jestem **Hanzolek**. Rozwijam projekty gamingowe — Fortune Adrift, The Corner Game Shop (GameShop), Pierwsi, RavenRP i narzędzia dla Minecrafta. Zajmuję się kierunkiem projektu, mechanikami, interfejsami, integracją i testowaniem kolejnych wersji.
+Jestem **Hanzolek**. Rozwijam projekty gamingowe — Fortune Adrift, The Corner Game Shop (GameShop), Pierwsi, RavenRP, Albion Refining Manager i narzędzia dla Minecrafta. Zajmuję się kierunkiem projektu, mechanikami, interfejsami, integracją i testowaniem kolejnych wersji.
 
 **The Corner Game Shop** i **Pierwsi** są w trakcie tworzenia. Wszystkie moje gry oraz RavenRP pokazuję jako portfolio — opisy i zrzuty ekranu. Pliki gier, wersje do pobrania, skrypty serwera i ich kod nie są tu udostępniane.
