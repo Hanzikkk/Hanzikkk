@@ -1,6 +1,6 @@
 # Changelog
 
-Historical versions are documented for portfolio purposes only. Early prototype entries are summarized where detailed release notes are unavailable. Only v0.17 is intended for public testing.
+Historical versions are documented for portfolio purposes only. Early prototype entries are summarized where detailed release notes are unavailable. Current test version: v0.19.2.
 
 | Version | Update name | Changes |
 |---|---|---|
@@ -22,6 +22,17 @@ Historical versions are documented for portfolio purposes only. Early prototype 
 | v0.16 | Storage & Optimizer Consistency | Latest-price table, migration backup, deduplication, 90-day history loading and rejection of invalid optimizer results. |
 | v0.16.1 | Interface & Consistency Patch | Version label correction, themed confirmation dialogs, scrollbars, opportunity popups and alert queue. |
 | v0.17 | Settings & Assistant Beta | Categorized settings, floating assistant chat, local conversation history, rule-based market and inventory analysis, silent development launcher and Windows installer configuration. |
+
+| v0.18 | Transport Logistics & Assistant Upgrade | Cargo estimates, equipment settings, owned mount library, transport recommendations, assistant improvements and GitHub Releases updater. |
+| v0.18.1 | Transport Data & Assistant Patch | Horse and ox catalogue, icons, partial resource weights, assistant improvements and update artifact configuration. |
+| v0.18.2 | Transport & Updater Fix | Centered update dialog, data retention changes, desktop shortcuts, expanded mount catalogue and public mount price lookup. |
+| v0.19 | Refining Optimizer Overhaul | Multi-stage production chains, consolidated shopping tables and orders, optimization modes and compact interface. |
+| v0.19.1 | Optimizer & Order Improvements | Grouped sales and refining rows, focus columns, price age warnings, purchase checklist and estimated material balance. |
+| v0.19.2 | Dynamic Purchase Tracking | Manual price adjustments, partial purchase batches, weighted average prices, remaining quantities and dynamic cost/profit forecasts. |
+
+## v0.19.2 — Current test release
+
+Purchase tracking supports multiple manually recorded batches at different prices while retaining original planned prices. Consolidated orders recalculate projected costs and profits. Market fees and material returns remain estimates; transport costs are not deducted from forecasts. Transport equipment coverage is incomplete. Automatic updating was tested successfully by the project owner in earlier v0.18 builds; the latest calculations still require practical validation.
 
 ## v0.17 — Test release
 
