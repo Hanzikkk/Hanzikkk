@@ -1,48 +1,67 @@
-# Changelog
+# Albion Refining Manager · Changelog
 
-Historical versions are documented for portfolio purposes only. Early prototype entries are summarized where detailed release notes are unavailable. Current test version: v0.19.6 BETA.
+**[v0.19.7 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.7)**
 
-| Version | Update name | Changes |
-|---|---|---|
-| v0.1 | Initial Prototype | Initial HTML proof of concept for refining calculations. |
-| v0.2 | Prototype Iteration | Continued development of the HTML prototype; exact change list unavailable. |
-| v0.3 | Prototype Iteration | Continued interface and calculation prototyping; exact change list unavailable. |
-| v0.4 | Prototype Iteration | Further prototype development; exact change list unavailable. |
-| v0.5 | Refining Prototype | Final early HTML prototype phase before desktop packaging. |
-| v0.6 | Desktop Foundation | Electron desktop packaging for Windows and SQLite persistence. |
-| v0.7 | Live Market Data | Public AODP current-price integration. |
-| v0.8 | Market History & Alerts | Historical price retrieval and opportunity notifications. |
-| v0.9 | Market Simplification | Streamlined market interface. |
-| v0.10 | Interface & Optimizer | Interface revisions and budget-based refining optimization. |
-| v0.11 | Focus Specialization | Specialization tree and focus cost calculations. |
-| v0.12 | Tier & Enchantment | Separate tier and enchantment selection; automatic saving. |
-| v0.13 | Resource Returns | Resource return rate calculations integrated into refining plans. |
-| v0.14 | Orderbook Preview | Experimental raw orderbook preview; endpoint and depth calculations not fully validated. |
-| v0.15 | Database Separation | Independent data directory, migration, uninstall data-retention prompt and 10 GiB soft storage threshold. |
-| v0.16 | Storage & Optimizer Consistency | Latest-price table, migration backup, deduplication, 90-day history loading and rejection of invalid optimizer results. |
-| v0.16.1 | Interface & Consistency Patch | Version label correction, themed confirmation dialogs, scrollbars, opportunity popups and alert queue. |
-| v0.17 | Settings & Assistant Beta | Categorized settings, floating assistant chat, local conversation history, rule-based market and inventory analysis, silent development launcher and Windows installer configuration. |
+If your current build cannot check for updates, install v0.19.7 manually once. The v0.19.6 installer was missing the local updater configuration.
 
-| v0.18 | Transport Logistics & Assistant Upgrade | Cargo estimates, equipment settings, owned mount library, transport recommendations, assistant improvements and GitHub Releases updater. |
-| v0.18.1 | Transport Data & Assistant Patch | Horse and ox catalogue, icons, partial resource weights, assistant improvements and update artifact configuration. |
-| v0.18.2 | Transport & Updater Fix | Centered update dialog, data retention changes, desktop shortcuts, expanded mount catalogue and public mount price lookup. |
-| v0.19 | Refining Optimizer Overhaul | Multi-stage production chains, consolidated shopping tables and orders, optimization modes and compact interface. |
-| v0.19.1 | Optimizer & Order Improvements | Grouped sales and refining rows, focus columns, price age warnings, purchase checklist and estimated material balance. |
-| v0.19.2 | Dynamic Purchase Tracking | Manual price adjustments, partial purchase batches, weighted average prices, remaining quantities and dynamic cost/profit forecasts. |
-| [v0.19.3](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.3) | Gathering & Inventory Import | Passive gathering for the local character, T1 resources, session management and on-demand inventory capture. |
-| [v0.19.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.4) | Inventory Import & Changelog | Monitor detection, improved digit recognition, zoomed quantity checks and in-app release history. |
-| [v0.19.5](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.5) | Gathering, Storage & Opportunities | 48-hour deal history and 10-second alerts, local learning from corrected screenshots, searchable stock, gathering specializations and session tiles. |
+## Version history
+
+| Version | Update | Changes |
+| --- | --- | --- |
+| [v0.19.7](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.7) | Gathering comparisons & updater fix | Session duration, hourly rates against earlier sessions, color-coded trends and a combined score. Compact market selectors, small icons and restored GitHub update configuration. |
 | [v0.19.6](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.6) | Gathering History & Statistics | Saved start and end times, city, quantity, estimated silver and fame with bonuses. Separate gathering totals, tile tooltips, optional Windows startup and stock history below search. |
+| [v0.19.5](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.5) | Gathering, Storage & Opportunities | 48-hour deal history and 10-second alerts, local learning from corrected screenshots, searchable stock, gathering specializations and session tiles. |
+| [v0.19.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.4) | Inventory Import & Changelog | Monitor detection, improved digit recognition, zoomed quantity checks and in-app release history. |
+| [v0.19.3](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.3) | Gathering & Inventory Import | Passive gathering for the local character, T1 resources, session management and on-demand inventory capture. |
+| v0.19.2 | Dynamic Purchase Tracking | Manual price adjustments, partial purchase batches, weighted average prices, remaining quantities and dynamic cost/profit forecasts. |
+| v0.19.1 | Optimizer & Order Improvements | Grouped sales and refining rows, focus columns, price age warnings, purchase checklist and estimated material balance. |
+| v0.19 | Refining Optimizer Overhaul | Multi-stage production chains, consolidated shopping tables and orders, optimization modes and compact interface. |
+| v0.18.2 | Transport & Updater Fix | Centered update dialog, data retention changes, desktop shortcuts, expanded mount catalogue and public mount price lookup. |
+| v0.18.1 | Transport Data & Assistant Patch | Horse and ox catalogue, icons, partial resource weights, assistant improvements and update artifact configuration. |
+| v0.18 | Transport Logistics & Assistant Upgrade | Cargo estimates, equipment settings, owned mount library, transport recommendations, assistant improvements and GitHub Releases updater. |
+| v0.17 | Settings & Assistant Beta | Categorized settings, floating assistant chat, local conversation history, rule-based market and inventory analysis, silent development launcher and Windows installer configuration. |
+| v0.16.1 | Interface & Consistency Patch | Version label correction, themed confirmation dialogs, scrollbars, opportunity popups and alert queue. |
+| v0.16 | Storage & Optimizer Consistency | Latest-price table, migration backup, deduplication, 90-day history loading and rejection of invalid optimizer results. |
+| v0.15 | Database Separation | Independent data directory, migration, uninstall data-retention prompt and 10 GiB soft storage threshold. |
+| v0.14 | Orderbook Preview | Experimental raw orderbook preview; endpoint and depth calculations not fully validated. |
+| v0.13 | Resource Returns | Resource return rate calculations integrated into refining plans. |
+| v0.12 | Tier & Enchantment | Separate tier and enchantment selection; automatic saving. |
+| v0.11 | Focus Specialization | Specialization tree and focus cost calculations. |
+| v0.10 | Interface & Optimizer | Interface revisions and budget-based refining optimization. |
+| v0.9 | Market Simplification | Streamlined market interface. |
+| v0.8 | Market History & Alerts | Historical price retrieval and opportunity notifications. |
+| v0.7 | Live Market Data | Public AODP current-price integration. |
+| v0.6 | Desktop Foundation | Electron desktop packaging for Windows and SQLite persistence. |
+| v0.5 | Refining Prototype | Final early HTML prototype phase before desktop packaging. |
+| v0.4 | Prototype Iteration | Further prototype development; exact change list unavailable. |
+| v0.3 | Prototype Iteration | Continued interface and calculation prototyping; exact change list unavailable. |
+| v0.2 | Prototype Iteration | Continued development of the HTML prototype; exact change list unavailable. |
+| v0.1 | Initial Prototype | Initial HTML proof of concept for refining calculations. |
 
-## v0.19.6 BETA
+Early prototype entries are summaries. Historical names describe development milestones.
+
+## How to read the session score
+
+Each hourly rate is compared with the mean of the corresponding rates from earlier sessions. A score of 100% matches your average. The score gives equal weight to available comparisons for quantity, silver and fame. Missing or partial metrics and sessions without a positive duration are excluded from the relevant comparisons.
+
+## Earlier release notes
+
+<details>
+<summary>v0.19.6 · Gathering history</summary>
 
 Gathering sessions start with the first resource and end when saved to the warehouse. Silver estimates use the lowest recorded sell prices up to 24 hours old at save time. Missing values in older sessions are left blank or marked with a dash. An asterisk identifies partial totals.
 
-## v0.19.2 — Dynamic Purchase Tracking
+</details>
+
+<details>
+<summary>v0.19.2 · Dynamic purchase tracking</summary>
 
 Purchase tracking supports multiple manually recorded batches at different prices while retaining original planned prices. Consolidated orders recalculate projected costs and profits. Market fees and material returns remain estimates; transport costs are not deducted from forecasts. Transport equipment coverage is incomplete. Automatic updating was tested successfully by the project owner in earlier v0.18 builds; the latest calculations still require practical validation.
 
-## v0.17 — Test release
+</details>
+
+<details>
+<summary>v0.17 · Desktop release</summary>
 
 ### Distribution
 The project owner built an NSIS Windows installer. Electron is packaged with the application; users should not need a separate Node.js installation. Windows installation and uninstall behavior still require practical validation.
@@ -59,4 +78,4 @@ Existing SQLite data location and refining engine retained. Market data is sourc
 ### Outstanding work
 Windows regression testing, exact focus calibration, market depth, reuse of returned materials, database aggregation and maintenance, installer shortcut options and optional local language model integration.
 
-Historical update names are descriptive portfolio labels rather than verified original release titles.
+</details>
