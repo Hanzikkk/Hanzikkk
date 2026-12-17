@@ -1,6 +1,6 @@
 # Changelog
 
-Historical versions are documented for portfolio purposes only. Early prototype entries are summarized where detailed release notes are unavailable. Current test version: v0.19.2.
+Historical versions are documented for portfolio purposes only. Early prototype entries are summarized where detailed release notes are unavailable. Current test version: v0.19.6 BETA.
 
 | Version | Update name | Changes |
 |---|---|---|
@@ -29,8 +29,16 @@ Historical versions are documented for portfolio purposes only. Early prototype 
 | v0.19 | Refining Optimizer Overhaul | Multi-stage production chains, consolidated shopping tables and orders, optimization modes and compact interface. |
 | v0.19.1 | Optimizer & Order Improvements | Grouped sales and refining rows, focus columns, price age warnings, purchase checklist and estimated material balance. |
 | v0.19.2 | Dynamic Purchase Tracking | Manual price adjustments, partial purchase batches, weighted average prices, remaining quantities and dynamic cost/profit forecasts. |
+| [v0.19.3](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.3) | Gathering & Inventory Import | Passive gathering for the local character, T1 resources, session management and on-demand inventory capture. |
+| [v0.19.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.4) | Inventory Import & Changelog | Monitor detection, improved digit recognition, zoomed quantity checks and in-app release history. |
+| [v0.19.5](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.5) | Gathering, Storage & Opportunities | 48-hour deal history and 10-second alerts, local learning from corrected screenshots, searchable stock, gathering specializations and session tiles. |
+| [v0.19.6](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.6) | Gathering History & Statistics | Saved start and end times, city, quantity, estimated silver and fame with bonuses. Separate gathering totals, tile tooltips, optional Windows startup and stock history below search. |
 
-## v0.19.2 — Current test release
+## v0.19.6 BETA
+
+Gathering sessions start with the first resource and end when saved to the warehouse. Silver estimates use the lowest recorded sell prices up to 24 hours old at save time. Missing values in older sessions are left blank or marked with a dash. An asterisk identifies partial totals.
+
+## v0.19.2 — Dynamic Purchase Tracking
 
 Purchase tracking supports multiple manually recorded batches at different prices while retaining original planned prices. Consolidated orders recalculate projected costs and profits. Market fees and material returns remain estimates; transport costs are not deducted from forecasts. Transport equipment coverage is incomplete. Automatic updating was tested successfully by the project owner in earlier v0.18 builds; the latest calculations still require practical validation.
 
