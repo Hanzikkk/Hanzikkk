@@ -1,6 +1,6 @@
 # Albion Refining Manager
 
-**Windows desktop application · v0.19.2 test build · In development**
+**Windows desktop application · v0.19.6 test build · In development**
 
 An independent companion tool for Albion Online players focused on resource refining, market analysis and investment planning. It uses public Albion Online Data Project market data and local calculations; it does not automate gameplay or access game memory.
 
@@ -17,17 +17,26 @@ An independent companion tool for Albion Online players focused on resource refi
 - Manual purchase batches at different prices, weighted average costs, remaining quantities and dynamic profit forecasts.
 - Automatic Windows updates through GitHub Releases; update detection and installation were successfully tested by the project owner.
 
+- Gathering session history with timestamps, destination city, resource counts, fame and estimated value at save time. Separate refining and gathering statistics.
+- Searchable warehouse, local inventory screenshot recognition, gathering specializations, 48-hour opportunity history and optional Windows startup.
+
+## Gathering and inventory
+
+Passive monitoring is enabled by default and requires Npcap x64. You can turn it off in Settings. It reads incoming gathering events locally. For manual screen import, open the inventory with 80% UI scale and small slots. Review quantities and enchantments before saving. Local patterns can be reset or exported. This is an independent beta project.
+
 ## Technology
 
 Electron, Node.js, JavaScript, HTML/CSS, SQLite, public AODP API, electron-builder / NSIS.
 
 ## Test build
 
-The current test version is v0.19.2. Windows installers are distributed through GitHub Releases; source code is not published here.
+The current test version is v0.19.6. Windows installers are distributed through GitHub Releases; source code is not published here.
 
-**[Download for Windows — v0.19.2 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
+**[Download for Windows — v0.19.6 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
 
 Select the EXE under Assets for a first installation. Existing installations with the updater can check for updates. Release metadata and blockmaps support automatic updates.
+
+If you tested a build labeled 1.19.x, run the 0.19.6 installer manually to return to the 0.19.x version line. The installer is unsigned.
 
 Status: experimental; back up existing data before updating.
 
@@ -41,6 +50,6 @@ Some base focus costs and rounding rules remain unverified. Market data can be s
 
 ## Polski opis
 
-Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.19.2 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
+Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.19.6 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Dodano również historię sesji zbieractwa, statystyki, wyszukiwanie w magazynie, import ekwipunku z ekranu i opcjonalny autostart. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
 
 Projekt nie jest oficjalnym produktem Albion Online ani Sandbox Interactive.
