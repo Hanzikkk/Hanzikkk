@@ -1,13 +1,14 @@
 # Albion Refining Manager · Changelog
 
-**[v0.19.8 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.8)**
+**[v0.19.9 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.9)**
 
-If your current build cannot check for updates, install v0.19.8 manually once. The v0.19.6 installer was missing the local updater configuration.
+If your current build cannot check for updates, install v0.19.9 manually once. The v0.19.6 installer was missing the local updater configuration.
 
 ## Version history
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.19.9](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.9) | T1 prices, optimizer layout and screen capture | Manual stock entry and market prices for T1 hide, wood and rock. Compact plan settings show the budget after reserves. Single-monitor capture works on first use. |
 | [v0.19.8](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.8) | Warehouse valuation & session history | Unit prices, line values and total stock value based on the lowest recorded sell offers in 24 hours. Availability groups matching stacks by city and sums reservations. Gathering history shows 20 sessions per page. |
 | [v0.19.7](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.7) | Gathering comparisons & updater fix | Session duration, hourly rates against earlier sessions, color-coded trends and a combined score. Compact market selectors, small icons and restored GitHub update configuration. |
 | [v0.19.6](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.6) | Gathering History & Statistics | Saved start and end times, city, quantity, estimated silver and fame with bonuses. Separate gathering totals, tile tooltips, optional Windows startup and stock history below search. |
