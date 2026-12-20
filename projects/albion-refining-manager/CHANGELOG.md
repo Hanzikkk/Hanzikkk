@@ -1,13 +1,14 @@
 # Albion Refining Manager · Changelog
 
-**[v0.19.9 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.9)**
+**[v0.20.0 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.0)**
 
-If your current build cannot check for updates, install v0.19.9 manually once. The v0.19.6 installer was missing the local updater configuration.
+If your current build cannot check for updates, install v0.20.0 manually once. The v0.19.6 installer was missing the local updater configuration.
 
 ## Version history
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.20.0](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.0) | Warehouse sales and import statistics | Record sales and removals from unreserved stock, compare three suggested prices and track units sold and gross revenue. Simplified manual entry, screenshot history and correction rates for tier, enchantment and quantity. |
 | [v0.19.9](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.9) | T1 prices, optimizer layout and screen capture | Manual stock entry and market prices for T1 hide, wood and rock. Compact plan settings show the budget after reserves. Single-monitor capture works on first use. |
 | [v0.19.8](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.8) | Warehouse valuation & session history | Unit prices, line values and total stock value based on the lowest recorded sell offers in 24 hours. Availability groups matching stacks by city and sums reservations. Gathering history shows 20 sessions per page. |
 | [v0.19.7](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.19.7) | Gathering comparisons & updater fix | Session duration, hourly rates against earlier sessions, color-coded trends and a combined score. Compact market selectors, small icons and restored GitHub update configuration. |
