@@ -17,7 +17,7 @@ Currently developing **The Corner Game Shop (GameShop)** and **Pierwsi**, alongs
 | [**Pierwsi**](projects/pierwsi) | A pixel-art god-game prototype about early humanity, settlements, faith and consequential choices | Early prototype · in development · showcase only |
 | [**RavenRP**](https://github.com/Hanzikkk/RavenRP-Showcase) | A FiveM roleplay server: gameplay systems, interfaces, configuration and integration | Server and script showcase; no downloadable resources |
 | [**AntiMultiAccount**](https://github.com/Hanzikkk/AntiMultiAccount) | Minecraft administration tools with GUI, MySQL storage and LuckPerms integration | Public documentation and compiled plugin releases |
-| [**Albion Refining Manager**](projects/albion-refining-manager) | Windows desktop companion for market analysis, refining optimization, inventory and sales tracking, transport planning, purchases and gathering statistics | v0.20.1 BETA · [Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/latest) · [Changelog](projects/albion-refining-manager/CHANGELOG.md) |
+| [**Albion Refining Manager**](projects/albion-refining-manager) | Windows desktop companion for market analysis, refining optimization, inventory and sales tracking, transport planning, purchases and gathering statistics | v0.20.2 BETA · [Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/latest) · [Changelog](projects/albion-refining-manager/CHANGELOG.md) |
 
 ## My workshop
 
