@@ -1,13 +1,14 @@
 # Albion Refining Manager · Changelog
 
-**[v0.20.2 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.2)**
+**[v0.20.3 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.3)**
 
-If your current build cannot check for updates, install v0.20.2 manually once. The v0.19.6 installer was missing the local updater configuration.
+If your current build cannot check for updates, install v0.20.3 manually once. The v0.19.6 installer was missing the local updater configuration.
 
 ## Version history
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.20.3](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.3) | Bulk sales and gathering session sorting | Record several tiers of one resource in a single city, with editable quantities and prices. Reservations stay in stock. Sale and removal tabs stay open after saving. Gross revenue appears next to stock value. Active sessions remember sorting by tier, quantity or value within each resource group. |
 | [v0.20.2](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.2) | Windows updates, resource filters and warehouse search | In-app updates show download progress, request silent installation in the existing folder and restart the app. Filter opportunities by resource type. Warehouse search accepts compact tier notation and common spelling mistakes. |
 | [v0.20.1](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.1) | Opportunity filters and resource detection | Filter offers and alerts by price drop, tier, enchantment and city. Compact sales and removal logs show 10 entries per page. Improved enchanted resource recognition and a new detection metric for reviewed imports. |
 | [v0.20.0](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.0) | Warehouse sales and import statistics | Record sales and removals from unreserved stock, compare three suggested prices and track units sold and gross revenue. Simplified manual entry, screenshot history and correction rates for tier, enchantment and quantity. |
