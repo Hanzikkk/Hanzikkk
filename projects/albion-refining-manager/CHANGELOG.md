@@ -1,13 +1,14 @@
 # Albion Refining Manager · Changelog
 
-**[v0.20.3 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.3)**
+**[v0.20.4 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.4)**
 
-If your current build cannot check for updates, install v0.20.3 manually once. The v0.19.6 installer was missing the local updater configuration.
+If your current build cannot check for updates, install v0.20.4 manually once. The v0.19.6 installer was missing the local updater configuration.
 
 ## Version history
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.20.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.4) | Refined materials and screenshot imports | Screenshot imports distinguish raw resources from refined materials, learn from corrections locally and track form accuracy. Separate warehouse sections use 115 refined icons and form-specific prices. Stock entry, sales, bulk sales and removals preserve the selected form. |
 | [v0.20.3](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.3) | Bulk sales and gathering session sorting | Record several tiers of one resource in a single city, with editable quantities and prices. Reservations stay in stock. Sale and removal tabs stay open after saving. Gross revenue appears next to stock value. Active sessions remember sorting by tier, quantity or value within each resource group. |
 | [v0.20.2](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.2) | Windows updates, resource filters and warehouse search | In-app updates show download progress, request silent installation in the existing folder and restart the app. Filter opportunities by resource type. Warehouse search accepts compact tier notation and common spelling mistakes. |
 | [v0.20.1](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.1) | Opportunity filters and resource detection | Filter offers and alerts by price drop, tier, enchantment and city. Compact sales and removal logs show 10 entries per page. Improved enchanted resource recognition and a new detection metric for reviewed imports. |
