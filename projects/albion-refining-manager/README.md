@@ -1,12 +1,14 @@
 # Albion Refining Manager
 
-**Windows desktop application · v0.20.4 test build · In development**
+**Windows desktop application · v0.21.0 test build · In development**
 
 An independent companion tool for Albion Online players focused on resource refining, market analysis and investment planning. It uses public Albion Online Data Project market data and local calculations; it does not automate gameplay or access game memory.
 
 ## Features
 
-- Market comparison across cities, five resource categories, tiers and enchantments; price age, historical averages and opportunity alerts.
+- Search 10,089 item variants in 18 categories by Polish or English name. Filter by tier, enchantment and quality. Compare Buy and Sell prices and their timestamps across six cities, with optional Brecilien. The catalog uses [Albion game data](https://github.com/ao-data/ao-bin-dumps).
+- The resource market retains manual refresh, historical averages and opportunity alerts. Manage automatic refresh and category monitoring in **Ustawienia → Rynek i API**.
+- Gathering sessions display fame to one decimal place and reuse icons during updates.
 - Budget-based refining plans, purchase and sale routes, market fees, Premium, resource returns and focus allocation.
 - Manual entry and market prices for raw T1 hide, wood and rock. The compact optimizer shows the budget after reserves and groups advanced settings and transport in expandable sections.
 - Sort active gathering sessions by tier, quantity or estimated value within each resource group. The app remembers your choice.
@@ -42,9 +44,9 @@ Electron, Node.js, JavaScript, HTML/CSS, SQLite, public AODP API, electron-build
 
 ## Test build
 
-The current test version is v0.20.4. Windows installers are distributed through GitHub Releases; source code is not published here.
+The current test version is v0.21.0. Windows installers are distributed through GitHub Releases; source code is not published here.
 
-**[Download for Windows — v0.20.4 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
+**[Download for Windows — v0.21.0 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
 
 Select the EXE under Assets for a first installation. Existing installations with the updater can check for updates. Release metadata and blockmaps support automatic updates.
 
