@@ -1,13 +1,16 @@
 # Albion Refining Manager · Changelog
 
-**[v0.21.0 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.21.0)**
+**[v0.22.2 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.2)**
 
-If your current build cannot check for updates, install v0.21.0 manually once. The v0.19.6 installer was missing the local updater configuration.
+If your current build cannot check for updates, install v0.22.2 manually once. Private testers already using v0.22.2 also need to install this public build manually. The v0.19.6 installer was missing the local updater configuration.
 
 ## Version history
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.22.2](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.2) | Automatic character profile | Automatically save detected gathering and refining levels. Switch character reading off independently of gathering in Settings. Removed the diagnostic panels, manual approval step, Quick Learn simulator and manual Focus calibration. |
+| v0.22.1 | Specialization detection · test notes only | Added byte-array support and matched numeric skill identifiers against known levels. |
+| v0.22.0 | Black Market and character profile · test notes only | Added Black Market bids, asks, order depth, seven-day trading volume and city comparisons. Combined gathering and refining levels in one view and introduced Focus and Learning Point readings. |
 | [v0.21.0](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.21.0) | Item market and gathering display | Search 10,089 item variants in Polish or English and compare Buy and Sell prices across six cities, with optional Brecilien. Resource auto-refresh controls and monitoring moved to Settings → Market and API. Manual refresh stays on the market. Gathering fame displays one decimal place and session updates reuse existing icons. |
 | [v0.20.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.4) | Refined materials and screenshot imports | Screenshot imports distinguish raw resources from refined materials, learn from corrections locally and track form accuracy. Separate warehouse sections use 115 refined icons and form-specific prices. Stock entry, sales, bulk sales and removals preserve the selected form. |
 | [v0.20.3](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.20.3) | Bulk sales and gathering session sorting | Record several tiers of one resource in a single city, with editable quantities and prices. Reservations stay in stock. Sale and removal tabs stay open after saving. Gross revenue appears next to stock value. Active sessions remember sorting by tier, quantity or value within each resource group. |
