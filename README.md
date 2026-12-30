@@ -17,7 +17,7 @@ Currently developing **The Corner Game Shop (GameShop)** and **Pierwsi**, alongs
 | [**Pierwsi**](projects/pierwsi) | A pixel-art god-game prototype about early humanity, settlements, faith and consequential choices | Early prototype · in development · showcase only |
 | [**RavenRP**](https://github.com/Hanzikkk/RavenRP-Showcase) | A FiveM roleplay server: gameplay systems, interfaces, configuration and integration | Server and script showcase; no downloadable resources |
 | [**AntiMultiAccount**](https://github.com/Hanzikkk/AntiMultiAccount) | Minecraft administration tools with GUI, MySQL storage and LuckPerms integration | Public documentation and compiled plugin releases |
-| [**Albion Refining Manager**](projects/albion-refining-manager) | Windows desktop companion for item search, Black Market comparisons, automatic character profiles, refining optimization, inventory and bulk sales tracking, transport planning, purchases and gathering statistics | v0.22.2 BETA · [Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/latest) · [Changelog](projects/albion-refining-manager/CHANGELOG.md) |
+| [**Albion Wingman**](projects/albion-refining-manager) | Windows desktop companion for item search, Black Market comparisons, automatic character profiles, refining optimization, inventory and bulk sales tracking, transport planning, purchases and gathering statistics | v0.22.4 BETA · [Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/latest) · [Changelog](projects/albion-refining-manager/CHANGELOG.md) |
 
 ## My workshop
 
@@ -30,6 +30,6 @@ Technologies used across my projects: **Godot / GDScript**, **FiveM / Lua / NUI*
 
 ## Po polsku
 
-Jestem **Hanzolek**. Rozwijam projekty gamingowe — Fortune Adrift, The Corner Game Shop (GameShop), Pierwsi, RavenRP, Albion Refining Manager i narzędzia dla Minecrafta. Zajmuję się kierunkiem projektu, mechanikami, interfejsami, integracją i testowaniem kolejnych wersji.
+Jestem **Hanzolek**. Rozwijam projekty gamingowe — Fortune Adrift, The Corner Game Shop (GameShop), Pierwsi, RavenRP, Albion Wingman i narzędzia dla Minecrafta. Zajmuję się kierunkiem projektu, mechanikami, interfejsami, integracją i testowaniem kolejnych wersji.
 
 **The Corner Game Shop** i **Pierwsi** są w trakcie tworzenia. Wszystkie moje gry oraz RavenRP pokazuję jako portfolio — opisy i zrzuty ekranu. Pliki gier, wersje do pobrania, skrypty serwera i ich kod nie są tu udostępniane.
