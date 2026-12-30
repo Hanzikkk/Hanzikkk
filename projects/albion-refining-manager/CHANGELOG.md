@@ -10,6 +10,7 @@ Versions v0.22.5 through v0.22.9 are private test builds. These entries document
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| v0.23.2 | Production and island specializations | Added 355 crafting and island progression nodes, searchable groups, automatic character-specific saves and manual editing. Level zero is distinguished from missing data. Daily Kill Fame and Death Fame charts cover 7, 30 or 90 days of locally recorded fights. |
 | v0.23.1 | Combat comparison and balance | Added twelve color shades for item power differences, centered combat loadouts and names, a silver balance in the sidebar and animated navigation. |
 | v0.23.0 | Calculators and PvP profile | Added crafting, farming, trading and transport calculators. Updated refining and market navigation. The character profile now includes fame statistics, kill and death histories, equipment, participant damage and healing, and automatic market estimates for losses. Simplified portrait settings. |
 | v0.22.9 | Portrait catalogue | Added automatic portrait and frame selection using character data on map entry. Preserved previous matches and added a choice of portrait variant. Unknown graphics keep the last image. |
