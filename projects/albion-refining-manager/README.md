@@ -1,10 +1,15 @@
-# Albion Refining Manager
+# Albion Wingman
 
-**Windows desktop application · v0.22.2 test build · In development**
+**Windows desktop application · v0.22.4 test build · In development**
 
 An independent companion tool for Albion Online players focused on resource refining, market analysis and investment planning. It uses public Albion Online Data Project market data and local calculations; it does not automate gameplay or access game memory.
 
+Formerly **Albion Refining Manager**. Existing local data and the update channel are retained.
+
 ## Features
+
+- **Dashboard and profile** show stock, sales, profit, orders, gathering, guild, alliance, Focus and LP. Switch between raw and refined stock.
+- **Portrait and frame** are experimental. On first connection per character per launch, recognized IDs can load images from [albion-icons](https://github.com/oscarxdev/albion-icons). Images are cached locally. Missing IDs keep the previous image. Manual selection is available.
 
 - **Black Market** in Caerleon shows observed buy and sell prices, order depth and seven-day trading volume. Compare city prices before taxes and transport.
 - **Character** shows Focus and Learning Points and automatically saves detected gathering and refining levels by character name. This is on by default and requires passive monitoring. You can disable character readings separately in Settings. Missing readings leave existing levels intact.
@@ -47,9 +52,9 @@ Electron, Node.js, JavaScript, HTML/CSS, SQLite, public AODP API, electron-build
 
 ## Test build
 
-The current test version is v0.22.2. Windows installers are distributed through GitHub Releases; source code is not published here.
+The current test version is v0.22.4. Windows installers are distributed through GitHub Releases; source code is not published here.
 
-**[Download for Windows — v0.22.2 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
+**[Download for Windows — v0.22.4 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
 
 Select the EXE under Assets for a first installation. Existing installations with the updater can check for updates. Release metadata and blockmaps support automatic updates.
 
@@ -69,6 +74,8 @@ Some base focus costs and rounding rules remain unverified. Market data can be s
 
 W zakładce Rynek znajdziesz Black Market w Caerleon, ceny skupu i sprzedaży, zlecenia oraz porównanie miast. Postać pokazuje Focus i punkty nauki. Rozpoznane poziomy zbieractwa i refiningu zapisują się automatycznie. Odczyt postaci można wyłączyć w Ustawieniach niezależnie od zbieractwa.
 
-Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.22.2 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Dodano również historię sesji zbieractwa, statystyki, wyszukiwanie w magazynie, import ekwipunku z ekranu i opcjonalny autostart. Historia pokazuje czas trwania oraz tempo zbierania względem wcześniejszych sesji. Magazyn wycenia stan według najniższych zapisanych cen sprzedaży z 24 godzin i łączy identyczne surowce w obrębie miasta. Historia zbieractwa pokazuje po 20 sesji na stronie. Dodano ręczne wprowadzanie i wycenę skóry, drewna i kamienia T1. Optymalizator pokazuje budżet po odjęciu rezerwy. Przy jednym monitorze import wybiera ekran automatycznie. W magazynie można rejestrować sprzedaż i usunięcia wolnych sztuk. Aplikacja podpowiada ceny i sumuje przychód brutto. Historia importu z ekranu pokazuje wycenę i udział pozycji zapisanych bez poprawek. Filtry okazji obejmują spadek ceny, tier, enchant i miasta. Historia sprzedaży pokazuje po 10 wpisów. Import lepiej rozpoznaje zaklęte surowce i mierzy, ile pozycji wykrywa bez ręcznego uzupełniania. W okazjach można wybrać rodzaje surowców. Wyszukiwarki w magazynie rozpoznają np. „skura 42” jako skórę T4.2. Po zatwierdzeniu aktualizacji aplikacja pokazuje postęp pobierania i uruchamia się ponownie po instalacji. Jeśli aktualizator zgłasza błąd, zainstaluj ręcznie v0.22.2. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
+Albion Wingman to dawna aplikacja Albion Refining Manager. Nowy pulpit pokazuje magazyn, sprzedaż i aktywną sesję. W zakładce Postać możesz wybrać portret i ramkę, gdy gra nie udostępni ich identyfikatorów.
+
+Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.22.4 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Dodano również historię sesji zbieractwa, statystyki, wyszukiwanie w magazynie, import ekwipunku z ekranu i opcjonalny autostart. Historia pokazuje czas trwania oraz tempo zbierania względem wcześniejszych sesji. Magazyn wycenia stan według najniższych zapisanych cen sprzedaży z 24 godzin i łączy identyczne surowce w obrębie miasta. Historia zbieractwa pokazuje po 20 sesji na stronie. Dodano ręczne wprowadzanie i wycenę skóry, drewna i kamienia T1. Optymalizator pokazuje budżet po odjęciu rezerwy. Przy jednym monitorze import wybiera ekran automatycznie. W magazynie można rejestrować sprzedaż i usunięcia wolnych sztuk. Aplikacja podpowiada ceny i sumuje przychód brutto. Historia importu z ekranu pokazuje wycenę i udział pozycji zapisanych bez poprawek. Filtry okazji obejmują spadek ceny, tier, enchant i miasta. Historia sprzedaży pokazuje po 10 wpisów. Import lepiej rozpoznaje zaklęte surowce i mierzy, ile pozycji wykrywa bez ręcznego uzupełniania. W okazjach można wybrać rodzaje surowców. Wyszukiwarki w magazynie rozpoznają np. „skura 42” jako skórę T4.2. Po zatwierdzeniu aktualizacji aplikacja pokazuje postęp pobierania i uruchamia się ponownie po instalacji. Jeśli aktualizator zgłasza błąd, zainstaluj ręcznie v0.22.4. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
 
 Projekt nie jest oficjalnym produktem Albion Online ani Sandbox Interactive.
