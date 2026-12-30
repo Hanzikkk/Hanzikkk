@@ -6,8 +6,15 @@ Albion Wingman was previously called Albion Refining Manager. If the updater fai
 
 ## Version history
 
+Versions v0.22.5 through v0.22.9 are private test builds. These entries document their changes only. The public Windows installer remains v0.22.4 BETA.
+
 | Version | Update | Changes |
 | --- | --- | --- |
+| v0.22.9 | Portrait catalogue | Added automatic portrait and frame selection using character data on map entry. Preserved previous matches and added a choice of portrait variant. Unknown graphics keep the last image. |
+| v0.22.8 | Portrait-only calibration | Added a three-step portrait check that leaves the frame unchanged. Compared appearance events with map entry data and distinguished missing fields from zero values. |
+| v0.22.7 | Appearance comparison | Added a four-step test for independent portrait and frame changes. Preserved the appearance event count across map changes. |
+| v0.22.6 | Passive appearance identification | Removed automatic portrait cropping. Expanded recognition of structured appearance data and added local numeric matching and diagnostics. |
+| v0.22.5 | Portrait sizing and retries | Enlarged portraits and adjusted frame alignment. Retried missing identifiers and tested an optional local HUD crop. |
 | [v0.22.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.4) | Albion Wingman | New helmet icon and wordmark. Once per character per launch, check for recognized portrait and ring IDs at connection. Cache the images locally and keep the last image when data is missing. Manual selection is available under Character. |
 | v0.22.3 | Dashboard and sidebar · notes only | New dashboard with inventory value, sales, refining profit, orders and gathering. Added character sidebar with guild, alliance, Focus and LP, local portrait, new icons and a raw/refined inventory switch. Removed the top menu. Included in v0.22.4. |
 | [v0.22.2](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.2) | Automatic character profile | Automatically save detected gathering and refining levels. Switch character reading off independently of gathering in Settings. Removed the diagnostic panels, manual approval step, Quick Learn simulator and manual Focus calibration. |
