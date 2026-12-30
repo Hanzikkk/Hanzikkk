@@ -1,13 +1,15 @@
-# Albion Refining Manager · Changelog
+# Albion Wingman · Changelog
 
-**[v0.22.2 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.2)**
+**[v0.22.4 BETA · Download for Windows](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
 
-If your current build cannot check for updates, install v0.22.2 manually once. Private testers already using v0.22.2 also need to install this public build manually. The v0.19.6 installer was missing the local updater configuration.
+Albion Wingman was previously called Albion Refining Manager. If the updater fails, install the latest build manually.
 
 ## Version history
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.22.4](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.4) | Albion Wingman | New helmet icon and wordmark. Once per character per launch, check for recognized portrait and ring IDs at connection. Cache the images locally and keep the last image when data is missing. Manual selection is available under Character. |
+| v0.22.3 | Dashboard and sidebar · notes only | New dashboard with inventory value, sales, refining profit, orders and gathering. Added character sidebar with guild, alliance, Focus and LP, local portrait, new icons and a raw/refined inventory switch. Removed the top menu. Included in v0.22.4. |
 | [v0.22.2](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.22.2) | Automatic character profile | Automatically save detected gathering and refining levels. Switch character reading off independently of gathering in Settings. Removed the diagnostic panels, manual approval step, Quick Learn simulator and manual Focus calibration. |
 | v0.22.1 | Specialization detection · test notes only | Added byte-array support and matched numeric skill identifiers against known levels. |
 | v0.22.0 | Black Market and character profile · test notes only | Added Black Market bids, asks, order depth, seven-day trading volume and city comparisons. Combined gathering and refining levels in one view and introduced Focus and Learning Point readings. |
