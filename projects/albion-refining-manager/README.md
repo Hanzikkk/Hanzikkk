@@ -1,6 +1,6 @@
 # Albion Wingman
 
-**Windows desktop application · v0.25.5 test build · In development**
+**Windows desktop application · v0.25.6 test build · In development**
 
 An independent companion tool for Albion Online players focused on resource refining, market analysis and investment planning. It uses public Albion Online Data Project market data and local calculations; it does not automate gameplay or access game memory.
 
@@ -52,9 +52,9 @@ Electron, Node.js, JavaScript, HTML/CSS, SQLite, public AODP API, electron-build
 
 ## Test build
 
-The current test version is v0.25.5. It includes a Black Market opportunity scanner, zoomable Roads of Avalon maps, a party loot logger and a damage and healing meter. Windows installers are distributed through GitHub Releases; source code is not published here.
+The current test version is v0.25.6. It shows resource cluster counts on Avalon maps and estimates Learning Points spent per gathered resource. It includes a Black Market opportunity scanner, zoomable Roads of Avalon maps, a party loot logger and a damage and healing meter. Windows installers are distributed through GitHub Releases; source code is not published here.
 
-**[Download for Windows — v0.25.5 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
+**[Download for Windows — v0.25.6 BETA](https://github.com/Hanzikkk/Hanzikkk/releases/latest)**
 
 Select the EXE under Assets for a first installation. Existing installations with the updater can check for updates. Release metadata and blockmaps support automatic updates.
 
@@ -76,6 +76,6 @@ W zakładce Rynek znajdziesz Black Market w Caerleon, ceny skupu i sprzedaży, z
 
 Albion Wingman to dawna aplikacja Albion Refining Manager. Nowy pulpit pokazuje magazyn, sprzedaż i aktywną sesję. W zakładce Postać możesz wybrać portret i ramkę, gdy gra nie udostępni ich identyfikatorów.
 
-Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.25.5 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Dodano również historię sesji zbieractwa, statystyki, wyszukiwanie w magazynie, import ekwipunku z ekranu i opcjonalny autostart. Historia pokazuje czas trwania oraz tempo zbierania względem wcześniejszych sesji. Magazyn wycenia stan według najniższych zapisanych cen sprzedaży z 24 godzin i łączy identyczne surowce w obrębie miasta. Historia zbieractwa pokazuje po 20 sesji na stronie. Dodano ręczne wprowadzanie i wycenę skóry, drewna i kamienia T1. Optymalizator pokazuje budżet po odjęciu rezerwy. Przy jednym monitorze import wybiera ekran automatycznie. W magazynie można rejestrować sprzedaż i usunięcia wolnych sztuk. Aplikacja podpowiada ceny i sumuje przychód brutto. Historia importu z ekranu pokazuje wycenę i udział pozycji zapisanych bez poprawek. Filtry okazji obejmują spadek ceny, tier, enchant i miasta. Historia sprzedaży pokazuje po 10 wpisów. Import lepiej rozpoznaje zaklęte surowce i mierzy, ile pozycji wykrywa bez ręcznego uzupełniania. W okazjach można wybrać rodzaje surowców. Wyszukiwarki w magazynie rozpoznają np. „skura 42” jako skórę T4.2. Po zatwierdzeniu aktualizacji aplikacja pokazuje postęp pobierania i uruchamia się ponownie po instalacji. Jeśli aktualizator zgłasza błąd, zainstaluj ręcznie v0.25.5. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
+Niezależna aplikacja desktopowa do analizy rynku, planowania refiningu i zarządzania inwestycjami w Albion Online. Wersja v0.25.6 BETA obejmuje wieloetapowe plany refiningu, zbiorcze listy zakupów, rekomendacje transportowe, rejestr zakupów partiami i automatyczne aktualizacje. Dodano również historię sesji zbieractwa, statystyki, wyszukiwanie w magazynie, import ekwipunku z ekranu i opcjonalny autostart. Historia pokazuje czas trwania oraz tempo zbierania względem wcześniejszych sesji. Magazyn wycenia stan według najniższych zapisanych cen sprzedaży z 24 godzin i łączy identyczne surowce w obrębie miasta. Historia zbieractwa pokazuje po 20 sesji na stronie. Dodano ręczne wprowadzanie i wycenę skóry, drewna i kamienia T1. Optymalizator pokazuje budżet po odjęciu rezerwy. Przy jednym monitorze import wybiera ekran automatycznie. W magazynie można rejestrować sprzedaż i usunięcia wolnych sztuk. Aplikacja podpowiada ceny i sumuje przychód brutto. Historia importu z ekranu pokazuje wycenę i udział pozycji zapisanych bez poprawek. Filtry okazji obejmują spadek ceny, tier, enchant i miasta. Historia sprzedaży pokazuje po 10 wpisów. Import lepiej rozpoznaje zaklęte surowce i mierzy, ile pozycji wykrywa bez ręcznego uzupełniania. W okazjach można wybrać rodzaje surowców. Wyszukiwarki w magazynie rozpoznają np. „skura 42” jako skórę T4.2. Po zatwierdzeniu aktualizacji aplikacja pokazuje postęp pobierania i uruchamia się ponownie po instalacji. Jeśli aktualizator zgłasza błąd, zainstaluj ręcznie v0.25.6. Projekt pozostaje w fazie testów. Korzysta z publicznego API oraz lokalnej bazy danych, bez ingerencji w klienta gry.
 
 Projekt nie jest oficjalnym produktem Albion Online ani Sandbox Interactive.
