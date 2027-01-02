@@ -10,6 +10,7 @@ Versions v0.22.5–v0.22.9 and v0.24.1–v0.25.4 are documented here without sep
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| [v0.25.5](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.25.5) | Black Market opportunities | Compare city sell offers with Black Market bids of the same quality. Filter by profit after tax and transport, return and quote age. Scan batches of 36 variants and keep alerts for up to 48 hours. Avalon maps show resource icons at close zoom. Party tabs moved to the left. |
 | v0.25.4 | Loot valuation | Estimate item values from the lowest available sell offers. View picked-up silver, item value and missing prices for each player and the party. Added loot bag detection and filters for consumable use. |
 | v0.25.3 | Equipment and item power | Keep the last known weapon across map changes. Read personal item power on demand from the open inventory at 80% UI scale. |
 | v0.25.2 | Party attribution | Record personal results from zone entry. Combine roster and equipment updates and attribute grouped health changes to individual members. |
