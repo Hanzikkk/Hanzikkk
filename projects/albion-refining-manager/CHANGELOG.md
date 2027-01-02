@@ -6,10 +6,17 @@ Albion Wingman was previously called Albion Refining Manager. If the updater fai
 
 ## Version history
 
-Versions v0.22.5 through v0.22.9 are private test builds. These entries document their changes only.
+Versions v0.22.5–v0.22.9 and v0.24.1–v0.25.4 are documented here without separate installers.
 
 | Version | Update | Changes |
 | --- | --- | --- |
+| v0.25.4 | Loot valuation | Estimate item values from the lowest available sell offers. View picked-up silver, item value and missing prices for each player and the party. Added loot bag detection and filters for consumable use. |
+| v0.25.3 | Equipment and item power | Keep the last known weapon across map changes. Read personal item power on demand from the open inventory at 80% UI scale. |
+| v0.25.2 | Party attribution | Record personal results from zone entry. Combine roster and equipment updates and attribute grouped health changes to individual members. |
+| v0.25.1 | Party detection | Handle incomplete rosters and early zone events. Added local diagnostics for party detection. |
+| v0.25.0 | Party | Added the Loot Logger, player breakdowns and session reset. The DPS Meter shows damage, healing, DPS, HPS and available equipment data. Results depend on observed events. |
+| v0.24.1 | Brecilien portals | Marked Brecilien portals on ten Roads of Avalon, added search aliases and translated Dashboard and Portals into Polish. |
+| [v0.24.0](https://github.com/Hanzikkk/Hanzikkk/releases/tag/v0.24.0) | Roads of Avalon | Added 400 searchable zones, zoomable HD maps, resource and chest markers, and a local travel history covering the current zone and ten previous visits. |
 | v0.23.2 | Production and island specializations | Added 355 crafting and island progression nodes, searchable groups, automatic character-specific saves and manual editing. Level zero is distinguished from missing data. Daily Kill Fame and Death Fame charts cover 7, 30 or 90 days of locally recorded fights. |
 | v0.23.1 | Combat comparison and balance | Added twelve color shades for item power differences, centered combat loadouts and names, a silver balance in the sidebar and animated navigation. |
 | v0.23.0 | Calculators and PvP profile | Added crafting, farming, trading and transport calculators. Updated refining and market navigation. The character profile now includes fame statistics, kill and death histories, equipment, participant damage and healing, and automatic market estimates for losses. Simplified portrait settings. |
