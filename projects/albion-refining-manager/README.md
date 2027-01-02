@@ -6,6 +6,8 @@ An independent companion tool for Albion Online players focused on resource refi
 
 Formerly **Albion Refining Manager**. Existing local data and the update channel are retained.
 
+[Albion Wingman website](https://albion-wingman.aleksyhanzewniak4.chatgpt.site) · [Join the Discord community](https://discord.gg/nD44TNhceM) · [Windows releases](https://github.com/Hanzikkk/Hanzikkk/releases/latest)
+
 ## Features
 
 - **Dashboard and profile** show stock, sales, profit, orders, gathering, guild, alliance, Focus and LP. Switch between raw and refined stock.
